@@ -12,9 +12,24 @@ El programa trabaja con el archivo ya compilado, así que no necesitas su proyec
 
 Un nombre seguro no demuestra que un archivo sea de confianza. Para eso hace falta una firma con certificado, que es otra cosa.
 
-# Instalar
+# Descargar
 
-Necesitas el [SDK de .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0) y [Git](https://git-scm.com/downloads). Abre una consola y escribe:
+En la página de [descargas](https://github.com/croketworld/Croket.Snk/releases/latest) hay un archivo para Windows y otro para Linux, los dos de 64 bits (x64). No se instalan y no necesitan .NET.
+
+En Windows, extrae el archivo `.zip` en una carpeta y abre una consola en ella. Deja `croket-snk.exe` junto a los demás archivos, porque los necesita. Windows puede avisar de que no conoce al editor, porque el programa no lleva firma digital.
+
+En Linux, abre una consola donde esté la descarga y escribe:
+
+```
+tar -xzf Croket.Snk-*-linux-x64.tar.gz
+cd Croket.Snk-*-linux-x64
+```
+
+Los ejemplos de este manual usan `croket-snk`. Desde la carpeta del programa, escribe `.\croket-snk` en Windows o `./croket-snk` en Linux. Para comprobar que funciona, añade `--version`.
+
+## Instalar desde el código
+
+Así puedes escribir `croket-snk` en cualquier carpeta. Necesitas el [SDK de .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0) y [Git](https://git-scm.com/downloads). Abre una consola y escribe:
 
 ```
 git clone https://github.com/croketworld/Croket.Snk.git
@@ -22,9 +37,6 @@ cd Croket.Snk
 dotnet pack Croket.Snk --configuration Release --output paquete
 dotnet tool install --global CroketWorld.Snk --add-source ./paquete
 ```
-
-Para comprobarlo, escribe `croket-snk --version`.
-
 # Firmar con el menú
 
 Escribe `croket-snk` y pulsa Intro.
