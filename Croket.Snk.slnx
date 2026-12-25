@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Croket.Snk.Core/Croket.Snk.Core.csproj" />
+  <Project Path="Croket.Snk.Tests/Croket.Snk.Tests.csproj" />
+  <Project Path="Croket.Snk/Croket.Snk.csproj" />
+</Solution>

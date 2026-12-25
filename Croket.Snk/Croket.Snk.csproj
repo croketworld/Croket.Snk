@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>croket-snk</AssemblyName>
+    <RootNamespace>Croket.Snk</RootNamespace>
+    <Version>0.0.1</Version>
+    <Company>CroketWorld</Company>
+    <Copyright>Copyright © 2026 CroketWorld</Copyright>
+    <Description>Signs .NET assemblies with a strong name. Firma ensamblados de .NET con un nombre seguro.</Description>
+    <PackageId>CroketWorld.Snk</PackageId>
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>croket-snk</ToolCommandName>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/croketworld/Croket.Snk</RepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Croket.Snk.Core\Croket.Snk.Core.csproj" />
+    <InternalsVisibleTo Include="Croket.Snk.Tests" />
+    <None Include="..\README.md;..\LICENSE.txt;..\THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="" />
+  </ItemGroup>
+</Project>
