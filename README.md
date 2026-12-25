@@ -15,7 +15,24 @@
 - **Conserva los símbolos** de depuración (PDB portable), incluidos o en un archivo aparte.
 - **Español e inglés**, menú, salida en JSON y registro en un archivo.
 
-### Instalar
+### Descargar
+
+En la página de [descargas](https://github.com/croketworld/Croket.Snk/releases/latest) hay un archivo para Windows y otro para Linux, los dos de 64 bits (x64). No se instalan y no necesitan .NET.
+
+- **Windows:** extrae `Croket.Snk-<versión>-win-x64.zip` en una carpeta y abre una consola en ella. El programa es `croket-snk.exe`; déjalo junto a los demás archivos, porque los necesita.
+- **Linux:** extrae el archivo y ejecuta el programa:
+
+```bash
+tar -xzf Croket.Snk-*-linux-x64.tar.gz
+cd Croket.Snk-*-linux-x64
+./croket-snk --version
+```
+
+En Linux hace falta la biblioteca `libicu`, que casi todas las distribuciones ya traen.
+
+Los programas no llevan firma digital, así que Windows puede avisar de que no conoce al editor. Con `SHA256SUMS.txt` puedes comprobar que la descarga está completa.
+
+### Compilar e instalar desde el código
 
 Necesitas el [SDK de .NET 11](https://dotnet.microsoft.com/download/dotnet/11.0).
 
@@ -109,7 +126,24 @@ dotnet test Croket.Snk.slnx
 - **Keeps the debugging symbols** (portable PDB), embedded or in a separate file.
 - **Spanish and English**, a menu, JSON output and a log file.
 
-### Install
+### Download
+
+The [downloads](https://github.com/croketworld/Croket.Snk/releases/latest) page has one file for Windows and one for Linux, both 64-bit (x64). There is nothing to install and they do not need .NET.
+
+- **Windows:** extract `Croket.Snk-<version>-win-x64.zip` to a folder and open a console in it. The program is `croket-snk.exe`; keep it with the other files, because it needs them.
+- **Linux:** extract the file and run the program:
+
+```bash
+tar -xzf Croket.Snk-*-linux-x64.tar.gz
+cd Croket.Snk-*-linux-x64
+./croket-snk --version
+```
+
+On Linux you need the `libicu` library, which almost every distribution already has.
+
+The programs are not digitally signed, so Windows may warn that it does not know the publisher. Use `SHA256SUMS.txt` to check that your download is complete.
+
+### Build and install from the source code
 
 You need the [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0).
 
