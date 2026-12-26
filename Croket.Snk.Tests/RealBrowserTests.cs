@@ -11,9 +11,9 @@ public sealed class RealBrowserTests
     public void SupportOpensTheBrowser() => RealBrowser.AssertOpens(Page, static () => Run("--support"));
 
     [RealBrowserFact]
-    public void TheMenuOpensTheBrowser() => RealBrowser.AssertOpens(Page, static () => Run(null, "6", "0"));
+    public void TheMenuOpensTheBrowser() => RealBrowser.AssertOpens(Page, static () => Run("--menu", "6", "0"));
 
-    static void Run(string? argument, params string[] answers)
+    static void Run(string argument, params string[] answers)
     {
         string program = Path.Combine(AppContext.BaseDirectory, typeof(Program).Assembly.GetName().Name + ".dll");
         using var process = Process.Start(new ProcessStartInfo("dotnet", $"\"{program}\" {argument}") { CreateNoWindow = true, RedirectStandardInput = true, RedirectStandardOutput = true })!;
