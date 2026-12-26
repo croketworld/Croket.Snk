@@ -105,7 +105,7 @@ Probado en Windows 11 y Ubuntu 24.04. En macOS no se ha probado.
 dotnet test Croket.Snk.slnx
 ```
 
-`Croket.Snk.Core` lee, firma y guarda las claves. `Croket.Snk` es la consola. Las pruebas usan el almacén de claves real, con nombres propios que borran al terminar.
+`Croket.Snk.Core` lee, firma y guarda las claves. `Croket.Snk` es la consola. Las pruebas usan el almacén de claves real, con nombres propios que borran al terminar. Las que abren el navegador solo funcionan con `CROKET_SNK_REAL=1`: úsalas en un Windows desechable. GitHub las pasa en cada cambio.
 
 ### Licencia
 
@@ -216,7 +216,7 @@ Tested on Windows 11 and Ubuntu 24.04. It has not been tested on macOS.
 dotnet test Croket.Snk.slnx
 ```
 
-`Croket.Snk.Core` reads, signs and stores the keys. `Croket.Snk` is the console. The tests use the real key store, with names of their own that they delete at the end.
+`Croket.Snk.Core` reads, signs and stores the keys. `Croket.Snk` is the console. The tests use the real key store, with names of their own that they delete at the end. Those that open the browser only work with `CROKET_SNK_REAL=1`: use them in a Windows that you can throw away. GitHub runs them in every change.
 
 ### Licence
 
