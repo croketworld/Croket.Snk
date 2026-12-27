@@ -1,0 +1,23 @@
+{
+  "code": "snk",
+  "name": "Croket.Snk",
+  "kind": "Tool",
+  "pricing": "FreeOpenSource",
+  "repository": "croketworld/Croket.Snk",
+  "versionFile": "Croket.Snk/Croket.Snk.csproj",
+  "logo": "docs/images/logo.png",
+  "guide": {
+    "es-ES": "docs/manual/es.md",
+    "en-GB": "docs/manual/en.md"
+  },
+  "texts": {
+    "es-ES": {
+      "tagline": "Firma ensamblados de .NET con un nombre seguro.",
+      "description": "Firma y comprueba archivos `.dll` y `.exe` de .NET ya compilados, sin necesitar su proyecto. También crea la clave y la guarda. Funciona en la consola de Windows, Linux y macOS."
+    },
+    "en-GB": {
+      "tagline": "Signs .NET assemblies with a strong name.",
+      "description": "It signs and checks compiled .NET `.dll` and `.exe` files, without needing their project. It also creates the key and stores it. It works in the console on Windows, Linux and macOS."
+    }
+  }
+}
