@@ -365,3 +365,4 @@ FodyWeavers.xsd
 # On Windows, *.snk also matches this folder.
 !Croket.Snk/
 !docs/release/
+.crkw/
