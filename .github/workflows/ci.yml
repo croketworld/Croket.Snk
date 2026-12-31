@@ -5,7 +5,7 @@ permissions:
 
 on:
   push:
-    branches: [ master, dev ]
+    branches: [ master, dev, 'try/**' ]
   pull_request:
     branches: [ master, dev ]
 
@@ -33,4 +33,6 @@ jobs:
           dotnet-version: 11.0.x
 
       - name: Build and test
+        env:
+          CROKET_SNK_REAL: 1
         run: dotnet test Croket.Snk.slnx --configuration Release
